@@ -62,4 +62,113 @@ console.log("for of loop");
 const s=["a","b"];
 for(let val of s){
     console.log(val);
+} 
+
+let name="malar";
+let city="mayiladuthurai";
+
+let a="hello";
+let b='hello';
+let c=`a`;
+
+// console.log(a[0]);
+
+console.log(a);
+
+let n1="2";
+let n2=2;
+
+console.log(n1+n2);
+console.log(typeof(n1));
+console.log(typeof(n2));
+
+console.log("my name is:${name}");
+
+
+console.log(a[0]);
+
+let arr=["apple","mango","banana"];
+console.log(arr[0]);
+console.log("update");
+arr[1]="orange";
+console.log(arr);
+
+console.log("loop");
+for(let i=0;i<arr.length;i++)
+{
+    console.log(arr[i]);
+}
+
+for(let arrs of arr){
+    console.log(arrs);
+}
+
+let m=new Set([1,2,3,4,1]);
+console.log(m);
+
+m.clear();
+console.log(m);
+
+let ma=new Set([1,2,3,4,1]);
+for(let ms of ma){
+    console.log([...ma].join(" "));
+}
+
+let ss= new Map();
+ss.set("apple",90);
+ss.set("bb",80);
+console.log(ss);
+
+for(sa of ss){
+    console.log(sa);
+}
+
+function* call(){
+    yield 1;
+    yield 2;
+    
+}
+let x=call();
+console.log(x.next());
+console.log(x.next());
+console.log(x.next());
+
+console.log("math operations");
+
+console.log(Math.floor(30.5));
+console.log(Math.min(2,20));
+console.log(Math.max(23,0));
+console.log(Math.random());
+
+console.log("Date object");
+let d=new Date();
+console.log(d);
+
+console.log(d.getDate());
+console.log(d.getHours());
+console.log(d.getSeconds());
+console.log(d.getMinutes());
+
+let dd=new Date();
+dd.setDate(11);
+dd.setMonth(10);
+dd.setFullYear(2011);
+console.log(dd);
+
+console.log(" find your age");
+let by=2003;
+let cy=new Date().getFullYear();
+let age=cy-by;
+console.log(age);
+
+console.log(" error handling");
+let aa="21";
+try{
+if(aa<18){
+    throw new Error("not elgiable");
+}
+   console.log("eligiable");
+}
+catch(error){
+    console.log(error.message);
 }
