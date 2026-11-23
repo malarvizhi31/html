@@ -172,3 +172,26 @@ if(aa<18){
 catch(error){
     console.log(error.message);
 }
+let myPromise = new Promise((resolve, reject) => {
+
+    let age = 15;
+
+    if(age >= 18) {
+        resolve("Eligible");
+    }
+    else {
+        reject("Not eligible");
+    }
+
+});
+
+myPromise
+.then((result) => {
+    console.log("Success:", result);
+})
+.catch((error) => {
+    console.log("Error:", error);
+})
+.finally(() => {
+    console.log("Process completed");
+});
