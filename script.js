@@ -195,3 +195,24 @@ myPromise
 .finally(() => {
     console.log("Process completed");
 });
+
+
+function orderFood() {
+
+    return new Promise((resolve, reject) => {
+
+        resolve("Food is ready");
+
+    });
+
+}
+
+async function getFood() {
+
+    let result = await orderFood();
+
+    console.log(result);
+
+}
+
+getFood();
