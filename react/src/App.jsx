@@ -4,6 +4,9 @@ import Navbar from "./components/navbar";
 import Home from "./pages/Home";
 import Login from "./pages/login";
 import Dashboard from"./pages/d";
+import Timer from"./components/Timer";
+import Video from"./components/Video";
+import Chat from"./components/Chat";
 function App() {
  const[user,setUser]=useState("");
    function handleLogin(username) {
@@ -43,9 +46,15 @@ function App() {
             <Navigate to="/login" />
           }
         />
+        <Route path="/timer" element={<Timer />} />
+
+        <Route path="/video" element={<Video />} />
+
+        <Route path="/chat" element={<Chat />} />
 
     </Routes>
     </BrowserRouter>
+   
         
   );
 }
